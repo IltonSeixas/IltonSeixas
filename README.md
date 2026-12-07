@@ -1,13 +1,15 @@
 # 👨‍💻 Ilton Seixas
 
-## Software Architect • Distributed Systems Engineer
+## Forward Deployed Engineer | Software Architect & Engineer
 ### Go • Rust • Java • TypeScript • WASM • Cloud & Edge
 
-Focused on distributed systems, edge runtimes, WebAssembly, and high-performance cloud-native architectures.
+Focused on secure systems for regulated domains, distributed systems, edge runtimes, WebAssembly, and cloud-native architectures.
 
 ---
 
 # 🚀 About Me
+
+I am a software engineer with more than 12 years of experience designing, building, and operating systems for clients across multiple industries, with degrees in Computer Science, Law, and Accounting. I bring regulatory and financial literacy to engineering work, turning contractual, regulatory, and privacy requirements into secure, production-ready software, with a focus on regulated domains and on solutions built alongside the client.
 
 Software architect and engineer specialized in high-complexity distributed systems, with a strong focus on low latency, horizontal scalability, resilience, and operational efficiency.
 
@@ -112,19 +114,25 @@ Orchestrating asynchronous communication, event-driven architectures, and high-t
 ## ☁️ Cloud & Infrastructure
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cloudflare,aws,gcp,docker,kubernetes,terraform,prometheus,grafana" />
+  <img src="https://skillicons.dev/icons?i=cloudflare,aws,docker,kubernetes,terraform,prometheus,grafana" />
 </p>
 
 ### Serverless & Edge Computing
 Designing globally distributed, ultra-low-latency architectures leveraging the **Cloudflare** ecosystem. Hands-on expertise implementing serverless compute with **Cloudflare Workers**, managing distributed state via **Durable Objects**, and orchestrating edge storage solutions with **R2**, **KV**, and **D1**.
 
 ### Multi-Cloud & Enterprise Infrastructure
-Deploying, securing, and scaling cloud-native applications across multi-cloud environments, including **AWS** (Amazon Web Services), **GCP** (Google Cloud Platform), and **OCI** (Oracle Cloud Infrastructure), with a strict focus on high availability and cost-efficiency.
+Deploying, securing, and scaling cloud-native applications across multi-cloud environments, including **AWS** (Amazon Web Services) and **OCI** (Oracle Cloud Infrastructure), with a strict focus on high availability and cost-efficiency.
 
 ### DevOps, Automation & Observability
 * **Containerization & Orchestration:** Building immutable deployment units with **Docker** and managing production workloads with **Kubernetes**.
 * **Infrastructure as Code (IaC):** Provisioning, versioning, and managing multi-cloud resources predictably using **Terraform**.
-* **Observability & Telemetry:** Engineering deep system visibility, distributed tracing, and proactive monitoring. Experienced in setting up metrics and log aggregation using **Prometheus** and **Grafana**, alongside leveraging **Cloudflare's native observability ecosystem** (Logpush, Workers Analytics, and OpenTelemetry integrations) to trace edge-network performance and ensure zero-downtime resilience.
+* **Observability & Telemetry:** Engineering deep system visibility, distributed tracing, and proactive monitoring. Experienced in setting up metrics and log aggregation using **Prometheus** and **Grafana**, alongside leveraging **Cloudflare's native observability** to trace edge-network performance and ensure zero-downtime resilience.
+
+---
+
+# ⚖️ Domain Fluency
+
+My degrees in Law and Accounting, alongside Computer Science, help me understand the client's business. I know contracts and the laws that most affect systems (the Brazilian Civil Code, LGPD, the Consumer Defense Code, regulation, and banking law), in any regulated sector, and I turn those rules into technical requirements and access controls. I also read financial statements, costs, auditing, and internal control, which lets me measure the value of a deployment and build records and controls that make systems auditable.
 
 ---
 
@@ -140,6 +148,10 @@ Experience with secure-by-design practices, OWASP Top 10, application hardening,
 
 🎓 Bachelor's Degree in Computer Science
 
+🎓 Bachelor's Degree in Law
+
+🎓 Bachelor's Degree in Accounting
+
 Strong commitment to continuous learning across software engineering, distributed systems, cloud architecture, and application security.
 
 ---
@@ -153,7 +165,7 @@ Strong commitment to continuous learning across software engineering, distribute
 
 # 📫 Contact
 
-* 🌐 [resume.iltonseixas.com/en](https://resume.iltonseixas.com/en)
+* 🌐 [resume.iltonseixas.com](https://resume.iltonseixas.com) (English) • [curriculo.iltonseixas.com](https://curriculo.iltonseixas.com) (Português)
 * 💼 [linkedin.com/in/iltonseixas](https://linkedin.com/in/iltonseixas)
 * 📧 [contact@iltonseixas.com](mailto:contact@iltonseixas.com)
 
