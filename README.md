@@ -3,15 +3,13 @@
 ## Forward Deployed Engineer | Software Architect & Engineer
 ### Go • Rust • Java • TypeScript • WASM • Cloud & Edge
 
-Focused on secure systems for regulated domains, distributed systems, edge runtimes, WebAssembly, and cloud-native architectures.
+Focused on secure, critical systems, distributed systems, edge runtimes, WebAssembly, and cloud-native architectures.
 
 ---
 
 # 🚀 About Me
 
-I am a software engineer with more than 12 years of experience designing, building, and operating systems for clients across multiple industries, with degrees in Computer Science, Law, and Accounting. I bring regulatory and financial literacy to engineering work, turning contractual, regulatory, and privacy requirements into secure, production-ready software, with a focus on regulated domains and on solutions built alongside the client.
-
-Software architect and engineer specialized in high-complexity distributed systems, with a strong focus on low latency, horizontal scalability, resilience, and operational efficiency.
+I am a software engineer with more than 12 years of experience designing, building, and operating systems for clients across multiple industries, with degrees in Computer Science, Law, and Accounting. I bring regulatory and financial literacy to engineering work, turning contractual, regulatory, and privacy requirements into secure, production-ready software, in any industry, with an emphasis on regulated domains and on solutions built alongside the client.
 
 I work across system architecture, technology strategy, and cloud-native, edge-first, and distributed application development, designing solutions that balance consistency, throughput, operational cost, maintainability, and long-term sustainability.
 
@@ -56,7 +54,7 @@ Building highly concurrent services, scalable microservices, and network systems
 Developing performance-critical components and systems engineering focused on compile-time memory safety, strict reliability, and ultra-low latency execution.
 
 ### Java
-Designing enterprise-grade backends, distributed architectures, and event-driven systems with a focus on modularity, robust scalability, and long-term maintainability.
+Designing enterprise-grade backends with the Spring ecosystem (Spring Boot, Spring Data, Spring Security, Spring Cloud, and Spring Batch), distributed architectures, and event-driven systems with a focus on modularity, robust scalability, and long-term maintainability.
 
 ### TypeScript
 Modern backend and full-stack development leveraging Node.js, Bun, and edge computing to deliver distributed applications and type-safe, high-performance APIs.
@@ -136,6 +134,12 @@ My degrees in Law and Accounting, alongside Computer Science, help me understand
 
 ---
 
+# 🤖 AI-Assisted Development
+
+I use Claude Code daily as an engineering partner: I specify, review, and decide, and quality and security gates determine what gets merged into the codebase. I always respect each client's confidentiality policies.
+
+---
+
 # 🔐 Security
 
 Security treated as an architectural principle rather than an afterthought.
@@ -159,7 +163,7 @@ Strong commitment to continuous learning across software engineering, distribute
 # 🌍 Languages
 
 * **Portuguese** — Native
-* **English** — Technical and professional proficiency
+* **English** — Upper Intermediate (B2), with advanced technical reading of documentation, RFCs, and articles
 
 ---
 
